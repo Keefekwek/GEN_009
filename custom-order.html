@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Orders - Croshine</title>
+    <meta name="description" content="Request a custom crochet item tailored to your preferences. Fill out our form to get started on your personalized creation.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500;600&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
+                        <circle cx="25" cy="25" r="20" stroke="#F1C0E8" stroke-width="2" fill="none"/>
+                        <path d="M15 25C15 25 20 15 25 25C30 35 35 25 35 25" stroke="#F1C0E8" stroke-width="2" fill="none"/>
+                        <path d="M15 20C15 20 20 30 25 20C30 10 35 20 35 20" stroke="#F1C0E8" stroke-width="2" fill="none"/>
+                    </svg>
+                    <span>Croshine</span>
+                </a>
+            </div>
+            <nav>
+                <ul class="main-nav">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="custom-order.html" class="active">Custom Orders</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="user-actions">
+                <a href="account.html" class="icon-link"><i class="fas fa-user"></i></a>
+                <a href="cart.html" class="icon-link"><i class="fas fa-shopping-cart"></i><span class="cart-count">0</span></a>
+            </div>
+            <div class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>Custom Orders</h1>
+            <p>Request a personalized crochet creation made just for you</p>
+        </section>
+
+        <section class="custom-order-intro">
+            <div class="custom-order-container">
+                <div class="custom-order-text">
+                    <h2>Your Vision, Our Craft</h2>
+                    <p>Looking for something unique that you can't find in our regular catalog? We can bring your ideas to life with a custom crochet creation tailored specifically to your needs.</p>
+                    <p>Whether it's a personalized gift, a special color combination, or a completely new design, we'd love to work with you to create something truly special.</p>
+                    <h3>The Custom Order Process</h3>
+                    <ol class="process-steps">
+                        <li>
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Submit Your Request</h4>
+                                <p>Fill out the form below with details about your vision, including item type, colors, size, and any other special requirements.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Get a Quote</h4>
+                                <p>We'll review your request and provide you with a price estimate and estimated completion time within 48 hours.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Approve and Pay</h4>
+                                <p>Once you approve the quote, we'll send you a payment link for a 50% deposit to begin work on your custom item.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h4>Crafting Process</h4>
+                                <p>We'll keep you updated on the progress with photos and potential adjustments as needed.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="step-number">5</div>
+                            <div class="step-content">
+                                <h4>Delivery</h4>
+                                <p>Upon completion and final payment, we'll carefully package and ship your custom creation directly to you.</p>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+                <div class="custom-order-image"></div>
+            </div>
+        </section>
+
+        <section class="custom-order-form">
+            <div class="form-container">
+                <h2>Custom Order Request Form</h2>
+                <p>Please provide as much detail as possible about your custom order request. The more information you share, the better we can understand your vision.</p>
+                
+                <form class="custom-form">
+                    <div class="form-section">
+                        <h3>Contact Information</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name*</label>
+                                <input type="text" id="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address*</label>
+                                <input type="email" id="email" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone">
+                        </div>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h3>Custom Item Details</h3>
+                        <div class="form-group">
+                            <label for="item-type">Type of Item*</label>
+                            <select id="item-type" required>
+                                <option value="">Select an item type</option>
+                                <option value="bag">Bag/Tote</option>
+                                <option value="hat">Hat/Beanie</option>
+                                <option value="toy">Amigurumi/Toy</option>
+                                <option value="home-decor">Home Decor</option>
+                                <option value="clothing">Clothing Item</option>
+                                <option value="other">Other (please specify)</option>
+                            </select>
+                        </div>
+                        <div class="form-group" id="other-type-group" style="display: none;">
+                            <label for="other-type">Please Specify</label>
+                            <input type="text" id="other-type">
+                        </div>
+                        <div class="form-group">
+                            <label for="colors">Preferred Colors*</label>
+                            <input type="text" id="colors" placeholder="e.g., pastel pink, light blue, cream" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="size">Size/Dimensions</label>
+                            <input type="text" id="size" placeholder="e.g., 12x16 inches, adult medium">
+                        </div>
+                        <div class="form-group">
+                            <label for="description">Detailed Description*</label>
+                            <textarea id="description" rows="5" placeholder="Please describe your custom item in detail. Include any patterns, designs, or specific features you'd like." required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="reference">Reference Images</label>
+                            <p class="form-note">Please share links to any reference images or inspiration.</p>
+                            <textarea id="reference" rows="2" placeholder="e.g., Pinterest links, Instagram posts, or other example URLs"></textarea>
+                        </div>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h3>Timeline & Budget</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="deadline">Do you have a deadline?</label>
+                                <input type="date" id="deadline">
+                            </div>
+                            <div class="form-group">
+                                <label for="budget">Budget Range</label>
+                                <select id="budget">
+                                    <option value="">Select a budget range</option>
+                                    <option value="under25">Under PHP 25</option>
+                                    <option value="25-50">PHP 25 - PHP 50</option>
+                                    <option value="50-100">PHP 50 - PHP 100</option>
+                                    <option value="100-200">PHP 100 - PHP 200</option>
+                                    <option value="over200">Over PHP200</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h3>Additional Information</h3>
+                        <div class="form-group">
+                            <label for="additional">Anything else we should know?</label>
+                            <textarea id="additional" rows="3" placeholder="Any additional information, special requests, or questions"></textarea>
+                        </div>
+                        <div class="form-group checkbox">
+                            <input type="checkbox" id="updates" checked>
+                            <label for="updates">I'd like to receive updates about my custom order via email</label>
+                        </div>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="submit" class="btn primary-btn">Submit Request</button>
+                        <button type="reset" class="btn outline-btn">Clear Form</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <section class="custom-examples">
+            <h2>Examples of Our Custom Work</h2>
+            <div class="examples-container">
+                <div class="example-item">
+                    <div class="example-img example1-img"></div>
+                    <div class="example-caption">
+                        <h3>Custom Pet Portrait</h3>
+                        <p>A crocheted wall hanging featuring a customer's beloved dog</p>
+                    </div>
+                </div>
+                <div class="example-item">
+                    <div class="example-img example2-img"></div>
+                    <div class="example-caption">
+                        <h3>Family of Amigurumi Bears</h3>
+                        <p>Custom set of bears with matching outfits for a family of four</p>
+                    </div>
+                </div>
+                <div class="example-item">
+                    <div class="example-img example3-img"></div>
+                    <div class="example-caption">
+                        <h3>Wedding Gift Blanket</h3>
+                        <p>Personalized blanket with the couple's names and wedding date</p>
+                    </div>
+                </div>
+                <div class="example-item">
+                    <div class="example-img example4-img"></div>
+                    <div class="example-caption">
+                        <h3>Custom Color Tote Set</h3>
+                        <p>Matching totes in custom colors for a bridesmaid gift set</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How much do custom orders cost?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>The cost of custom orders varies widely depending on the complexity, size, materials, and time required. Simple items like a basic hat might start around PHP 30, while complex designs like detailed amigurumi or large blankets can range from PHP 50 to PHP 200+. We'll provide a detailed quote before beginning any work.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How long does it take to complete a custom order?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Completion time depends on the item's complexity and our current order volume. Simple items might take 1-2 weeks, while more complex projects can take 3-6 weeks. We'll provide an estimated timeline when we send your quote, and we'll keep you updated on progress throughout the process.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can I request changes once the work has started?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Minor adjustments can often be accommodated during the process. We'll send you progress photos to ensure we're on the right track. Significant changes once work has begun may incur additional costs or extend the timeline. We'll always discuss any changes with you before proceeding.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What if I'm not satisfied with the final product?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Your satisfaction is our priority. If the finished item doesn't meet your expectations, we'll work with you to make adjustments if possible. This is why we provide progress updates throughout the creation process, to ensure we're creating exactly what you envision.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do you offer refunds on custom orders?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Since custom items are made specifically for you, we don't offer refunds once production has begun. We require a 50% non-refundable deposit to start work, with the remaining balance due before shipping. This is why we take extra care to understand your requirements and provide progress updates.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Croshine</h3>
+                <p>Handmade crochet items crafted with love and sustainable materials.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                    <a href="#" aria-label="Etsy"><i class="fab fa-etsy"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Shop</h3>
+                <ul>
+                    <li><a href="products.html#accessories">Accessories</a></li>
+                    <li><a href="products.html#home-decor">Home Decor</a></li>
+                    <li><a href="products.html#toys">Toys & Amigurumi</a></li>
+                    <li><a href="products.html#wearables">Wearables</a></li>
+                    <li><a href="custom-order.html">Custom Orders</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Information</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="credits.html">Credits</a></li>
+                    <li><a href="#">Care Instructions</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-envelope"></i> maru.aguilon.up@gmail.com</p>
+                <p><i class="fas fa-phone"></i> (+63) 968 207 1568</p>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Lucao Street, Dagupan City</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 Croshine. All rights reserved.</p>
+        </div>
+    </footer>
+<script src="js/croshine.js"></script>
+</body>
+</html>
